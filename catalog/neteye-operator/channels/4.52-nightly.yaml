@@ -5,7 +5,9 @@ entries:
   - name: neteye-operator.0.4.0-nightly-a4cdda47c5af
   - name: neteye-operator.0.5.0-nightly-2efda89c656e
   - name: neteye-operator.0.5.0-nightly-11c9d341f472
-    replaces: neteye-operator.0.5.0-nightly-2efda89c656e
+  - name: neteye-operator.0.5.0-nightly-b59f33795a4e
+    replaces: neteye-operator.0.5.0-nightly-11c9d341f472
     skips:
       - neteye-operator.0.4.0-nightly-a4cdda47c5af
+      - neteye-operator.0.5.0-nightly-2efda89c656e
       - neteye-operator.0.4.0-nightly-cbaa5ff61b9d
