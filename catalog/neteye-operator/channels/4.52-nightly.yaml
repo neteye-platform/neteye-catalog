@@ -8,10 +8,12 @@ entries:
   - name: neteye-operator.0.5.0-nightly-b59f33795a4e
   - name: neteye-operator.0.5.0-nightly-6dd9db51b0fe
   - name: neteye-operator.0.5.1-nightly-1084422e76f3
-    replaces: neteye-operator.0.5.0-nightly-6dd9db51b0fe
+  - name: neteye-operator.0.5.1-nightly-859755445ae0
+    replaces: neteye-operator.0.5.1-nightly-1084422e76f3
     skips:
       - neteye-operator.0.4.0-nightly-a4cdda47c5af
       - neteye-operator.0.5.0-nightly-2efda89c656e
       - neteye-operator.0.5.0-nightly-11c9d341f472
       - neteye-operator.0.5.0-nightly-b59f33795a4e
-      - neteye-operator.0.4.0-nightly-c47c5c42608c
+      - neteye-operator.0.5.0-nightly-6dd9db51b0fe
+      - neteye-operator.0.4.0-nightly-2442bd8593ff
