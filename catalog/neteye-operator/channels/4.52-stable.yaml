@@ -14,3 +14,4 @@ entries:
     skips:
       - neteye-operator.0.5.0
       - neteye-operator.0.4.0
+      - neteye-operator.0.4.2
