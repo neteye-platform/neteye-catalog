@@ -21,3 +21,10 @@ entries:
       - neteye-operator.0.5.0
       - neteye-operator.0.5.1
       - neteye-operator.0.4.2
+  - name: neteye-operator.0.7.1
+    replaces: neteye-operator.0.7.0
+    skips:
+      - neteye-operator.0.5.0
+      - neteye-operator.0.5.1
+      - neteye-operator.0.6.0
+      - neteye-operator.0.4.2
