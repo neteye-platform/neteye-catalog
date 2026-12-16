@@ -1047,3 +1047,18 @@ properties:
     value:
       packageName: neteye-operator
       version: 0.7.0-nightly-7cea8b4d979b
+---
+schema: olm.bundle
+name: neteye-operator.0.4.2-nightly-9ce59b513ab2
+package: neteye-operator
+image: ghcr.io/neteye-platform/neteye-operator-bundle:0.4.2-nightly-9ce59b513ab2
+properties:
+  - type: olm.gvk
+    value:
+      group: operators.coreos.com
+      kind: ClusterServiceVersion
+      version: v1alpha1
+  - type: olm.package
+    value:
+      packageName: neteye-operator
+      version: 0.4.2-nightly-9ce59b513ab2
