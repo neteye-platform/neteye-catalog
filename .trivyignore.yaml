@@ -1,0 +1,7 @@
+misconfigurations:
+  - id: DS-0026
+    paths:
+      - Dockerfile
+    statement: >-
+      OLM catalog image: only OLM runs it, and OLM probes the gRPC registry
+      server of the CatalogSource pod itself.
