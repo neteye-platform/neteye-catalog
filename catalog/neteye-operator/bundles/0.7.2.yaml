@@ -1,0 +1,14 @@
+schema: olm.bundle
+name: neteye-operator.0.7.2
+package: neteye-operator
+image: ghcr.io/neteye-platform/neteye-operator-bundle@sha256:4197ab30b9b3ed191da51aa823f1242cd45117569b65ca0948b596c06fa6d3bb
+properties:
+  - type: olm.gvk
+    value:
+      group: operators.coreos.com
+      kind: ClusterServiceVersion
+      version: v1alpha1
+  - type: olm.package
+    value:
+      packageName: neteye-operator
+      version: 0.7.2
